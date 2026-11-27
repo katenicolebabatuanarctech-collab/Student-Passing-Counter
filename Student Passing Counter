@@ -1,0 +1,36 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    int grade;
+    int student = 1;
+    int counter= 0;
+    int studentPassed = 0;
+    int studentFailed = 0;
+
+    cout << "Enter number of students: ";
+    cin >> counter;
+
+    while (student <= 10) {
+
+        cout << "Enter grade of student " << student << ": ";
+        cin >> grade;
+
+        if (grade >= 75) {
+            studentPassed++;
+            cout << "Student Passed!\n";
+        }
+        else {
+            studentFailed++;
+            cout << "Student Failed!\n";
+        }
+
+        student++;
+    }
+
+    cout << "Number of Students Passed: " << studentPassed << "\n";
+    cout << "Number of Students Failed: " << studentFailed << "\n";
+
+    return 0;
+}
